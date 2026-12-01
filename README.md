@@ -4,6 +4,8 @@ Uma skill em português do Brasil que transforma qualquer IA (Claude, ChatGPT, G
 
 Na prática, é o caminho para você ter a sua própria "Fran" (o nome da assistente que o Tiago usa no dia a dia; a sua pode ter o nome que você quiser).
 
+**Site da mentoria (skill, apresentação, templates e passo a passo):** https://mentoria-segundo-cerebro.pages.dev
+
 ## Como usar em 30 segundos
 
 1. Abra o seu Claude, ChatGPT ou Grok Bot (ou qualquer IA).
