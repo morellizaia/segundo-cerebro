@@ -27,7 +27,7 @@ Em cerca de 30 minutos você sai com:
 - a plataforma escolhida e os sistemas conectados com segurança (e-mail, agenda, Notion, Drive, Slack, e WhatsApp com cautela);
 - um assistente com nome, tom de voz e regras de ouro;
 - o seu **arquivo de instruções do assistente**, preenchido e pronto para colar;
-- 3 rotinas prontas: briefing da manhã, resumo de reuniões e revisão semanal.
+- 3 rotinas prontas, com versão para o assistente rodar sozinho (briefing da manhã, resumo de reuniões e revisão semanal). A premissa é a proatividade: o agente trabalha e avisa, em vez de esperar pedido.
 
 ## O que a skill faz (8 etapas)
 
